@@ -1,0 +1,107 @@
+<resources>
+    <string name="app_name">StudentHelper</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string name="prompt_course">Выберите курс</string>
+    <string name="prompt_semester">Выберите семестр</string>
+    <string name="prompt_subject">Выберите предмет</string>
+
+    <string name="task_detail_deadline">Дедлайн: %s</string>
+    <string name="task_detail_type">Тип: %s</string>
+    <string name="task_detail_week">Неделя: %d</string>
+
+
+    <string-array name="task_types_full">
+        <item>СРСП (Самостоятельная работа)</item>
+        <item>Практика</item>
+        <item>Лабораторная</item>
+        <item>Проект</item>
+        <item>Курсовая</item>
+        <item>Контрольная</item>
+        <item>РК (Рубежный контроль)</item>
+        <item>Тест</item>
+        <item>Экзамен</item>
+    </string-array>
+
+    <string-array name="grade_assignment_types">
+        <item>СРСП (Самостоятельная работа)</item>
+        <item>Практика</item>
+        <item>Лабораторная</item>
+        <item>Проект</item>
+        <item>Курсовая</item>
+        <item>Контрольная</item>
+        <item>РК (Рубежный контроль)</item>
+        <item>Тест</item>
+        <item>Экзамен</item>
+        <item>Прочее</item> </string-array>
+
+    <string-array name="default_courses">
+        <item>Все курсы</item>
+        <item>1 Курс</item>
+        <item>2 Курс</item>
+        <item>3 Курс</item>
+        <item>4 Курс</item>
+        <item>5 Курс</item>
+        <item>6 Курс</item>
+        <item>7 Курс</item>
+    </string-array>
+
+    <string-array name="default_semesters">
+        <item>Все семестры</item>
+        <item>1 Семестр</item>
+        <item>2 Семестр</item>
+    </string-array>
+
+    <string-array name="days_of_week">
+        <item>Понедельник</item>
+        <item>Вторник</item>
+        <item>Среда</item>
+        <item>Четверг</item>
+        <item>Пятница</item>
+        <item>Суббота</item>
+        <item>Воскресенье</item>
+    </string-array>
+
+    <string-array name="lesson_types">
+        <item>Лекция</item>
+        <item>Практика</item>
+        <item>Лабораторная</item>
+        <item>Консультация</item>
+        <item>Экзамен</item>
+    </string-array>
+
+    <string-array name="task_priority">
+        <item>Низкий</item>
+        <item>Средний</item>
+        <item>Высокий</item>
+    </string-array>
+    <string-array name="task_types">
+        <item>Домашняя работа</item>
+        <item>Курсовая</item>
+        <item>Проект</item>
+        <item>Контрольная</item>
+        <item>РК</item>
+        <item>Реферат</item>
+    </string-array>
+
+    <string-array name="week_numbers">
+        <item>Не привязано</item>
+        <item>Неделя 1</item>
+        <item>Неделя 2</item>
+        <item>Неделя 3</item>
+        <item>Неделя 4</item>
+        <item>Неделя 5</item>
+        <item>Неделя 6</item>
+        <item>Неделя 7</item>
+        <item>Неделя 8</item>
+        <item>Неделя 9</item>
+        <item>Неделя 10</item>
+        <item>Неделя 11</item>
+        <item>Неделя 12</item>
+        <item>Неделя 13</item>
+        <item>Неделя 14</item>
+        <item>Неделя 15</item>
+    </string-array>
+
+
+</resources>

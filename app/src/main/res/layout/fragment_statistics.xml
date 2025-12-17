@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8FAFC"
+    tools:context=".fragments.StatisticsFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Статистика"
+            android:textSize="28sp"
+            android:fontFamily="sans-serif-black"
+            android:textColor="@color/primary"
+            android:layout_marginBottom="24dp"/>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            app:cardCornerRadius="16dp"
+            app:cardBackgroundColor="@color/white"
+            app:strokeWidth="1dp"
+            app:strokeColor="#E2E8F0">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                    <Spinner android:id="@+id/spinnerStatsCourse" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:layout_marginEnd="8dp"/>
+                    <Spinner android:id="@+id/spinnerStatsSemester" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1"/>
+                </LinearLayout>
+                <Spinner android:id="@+id/spinnerStatsSubject" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="8dp"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            app:cardCornerRadius="24dp"
+            app:cardBackgroundColor="@color/primary">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp" android:gravity="center">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Всего выполнено задач" android:textColor="#CCFFFFFF" android:textSize="14sp"/>
+                <TextView android:id="@+id/textViewTotalCompleted" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="48sp" android:fontFamily="sans-serif-black" android:textColor="@color/white" tools:text="15" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView android:text="Статусы" android:textStyle="bold" android:layout_marginBottom="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <com.github.mikephil.charting.charts.PieChart android:id="@+id/pieChartStatus" android:layout_width="match_parent" android:layout_height="250dp" android:layout_marginBottom="32dp"/>
+
+        <TextView android:text="Типы задач" android:textStyle="bold" android:layout_marginBottom="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <com.github.mikephil.charting.charts.PieChart android:id="@+id/pieChartTaskType" android:layout_width="match_parent" android:layout_height="250dp" android:layout_marginBottom="32dp"/>
+
+        <TextView android:text="Приоритеты" android:textStyle="bold" android:layout_marginBottom="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <com.github.mikephil.charting.charts.BarChart android:id="@+id/barChartPriority" android:layout_width="match_parent" android:layout_height="250dp" android:layout_marginBottom="32dp"/>
+
+        <TextView android:text="Успеваемость по неделям" android:textStyle="bold" android:layout_marginBottom="8dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <com.github.mikephil.charting.charts.LineChart android:id="@+id/lineChartWeekly" android:layout_width="match_parent" android:layout_height="250dp" android:layout_marginBottom="40dp"/>
+    </LinearLayout>
+</ScrollView>

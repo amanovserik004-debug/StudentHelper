@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/nav_curriculum">
+
+    <fragment
+        android:id="@+id/nav_curriculum"
+        android:name="com.example.studenthelper3.fragments.CurriculumFragment"
+        android:label="Учебная программа"
+        tools:layout="@layout/fragment_curriculum" />
+
+    <fragment
+        android:id="@+id/nav_planner"
+        android:name="com.example.studenthelper3.fragments.PlannerFragment"
+        android:label="Планировщик"
+        tools:layout="@layout/fragment_planner" />
+
+    <fragment
+        android:id="@+id/nav_tasks"
+        android:name="com.example.studenthelper3.fragments.TasksFragment"
+        android:label="Задания"
+        tools:layout="@layout/fragment_tasks" >
+        <action
+            android:id="@+id/action_nav_tasks_to_statisticsFragment"
+            app:destination="@id/nav_statistics" />
+
+        <action
+            android:id="@+id/action_nav_tasks_to_taskDetailsFragment"
+            app:destination="@id/taskDetailsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/taskDetailsFragment"
+        android:name="com.example.studenthelper3.fragments.TaskDetailsFragment"
+        android:label="Детали Задания"
+        tools:layout="@layout/fragment_task_details">
+
+        <argument
+            android:name="taskId"
+            app:argType="integer" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_notes"
+        android:name="com.example.studenthelper3.fragments.NotesFragment"
+        android:label="Конспекты и Файлы"
+        tools:layout="@layout/fragment_notes" />
+
+    <fragment
+        android:id="@+id/nav_statistics"
+        android:name="com.example.studenthelper3.fragments.StatisticsFragment"
+        android:label="Статистика Заданий"
+        tools:layout="@layout/fragment_statistics" />
+
+    <fragment
+        android:id="@+id/nav_grades"
+        android:name="com.example.studenthelper3.fragments.GradesFragment"
+        android:label="Оценки и GPA"
+        tools:layout="@layout/fragment_grades">
+        <action
+            android:id="@+id/action_nav_grades_to_subjectDetailGradesFragment"
+            app:destination="@id/subjectDetailGradesFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/subjectDetailGradesFragment"
+        android:name="com.example.studenthelper3.fragments.SubjectDetailGradesFragment"
+        android:label="Таблица успеваемости"
+        tools:layout="@layout/fragment_subject_detail_grades">
+        <argument
+            android:name="subjectId"
+            app:argType="integer" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_profile"
+        android:name="com.example.studenthelper3.fragments.ProfileFragment"
+        android:label="Профиль"
+        tools:layout="@layout/fragment_profile" />
+
+    <fragment
+        android:id="@+id/nav_exam_topics"
+        android:name="com.example.studenthelper3.fragments.ExamTopicsFragment"
+        android:label="План Экзамена"
+        tools:layout="@layout/fragment_exam_topics" />
+
+    <fragment
+        android:id="@+id/nav_archive"
+        android:name="com.example.studenthelper3.fragments.ArchiveFragment"
+        android:label="Архив Предметов"
+        tools:layout="@layout/fragment_archive" />
+
+    <fragment
+        android:id="@+id/nav_notifications"
+        android:name="com.example.studenthelper3.fragments.NotificationsSettingsFragment"
+        android:label="Настройки Уведомлений"
+        tools:layout="@layout/fragment_notifications_settings" />
+
+    <fragment
+        android:id="@+id/nav_password_manager"
+        android:name="com.example.studenthelper3.fragments.PasswordManagerFragment"
+        android:label="Менеджер Паролей"
+        tools:layout="@layout/fragment_password_manager" />
+</navigation>

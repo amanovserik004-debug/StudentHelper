@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "505153472818",
+    "project_id": "studenthelper-3-app",
+    "storage_bucket": "studenthelper-3-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:505153472818:android:8e6c8ea977336b56acaf2b",
+        "android_client_info": {
+          "package_name": "com.example.studenthelper3"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "505153472818-tvau2tssfa85kpo2gah15hnfpcl9r5te.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.studenthelper3",
+            "certificate_hash": "c65dcb0b15048dc554fef6250ab85460b0205b8a"
+          }
+        },
+        {
+          "client_id": "505153472818-jgf8pnmps8sd6sq1disisej2fpeb15ul.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCME3GSaT_bWCuaeH4dUIibyNcQTBAlbO4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "505153472818-jgf8pnmps8sd6sq1disisej2fpeb15ul.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
